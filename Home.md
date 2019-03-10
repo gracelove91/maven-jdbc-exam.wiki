@@ -22,8 +22,38 @@ mysql> select * from role;
 |     102 | Project manager |
 +---------+-----------------+
 ```
-## 190310
- jdbc, maven, mysql을 이용해서 입력/수정/삭제/조회 하는 예제 프로그램입니다.
-
+# Role.java
+```
+public class Role {
+	private Integer roleId;
+	private String description;
+	
+	
+	public Role(Integer roleId, String description) {
+		super();
+		this.roleId = roleId;
+		this.description = description;
+	}
+	
+	public Integer getRoleId() {
+		return roleId;
+	}
+	public void setRoleId(Integer roleId) {
+		this.roleId = roleId;
+	}
+	public String getDescription() {
+		return description;
+	}
+	public void setDescription(String description) {
+		this.description = description;
+	}
+	
+	@Override
+	public String toString() {
+		return "Role [roleId=" + roleId + ", description=" + description + "]";
+	}
+	
+}
+```
 
 
