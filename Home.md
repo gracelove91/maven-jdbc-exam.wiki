@@ -22,7 +22,7 @@ mysql> select * from role;
 |     102 | Project manager |
 +---------+-----------------+
 ```
-# Role.java
+# /jdbcexam2/src/main/java/kr/or/connet/jdbcexam2/dto/Role.java
 ```
 public class Role {
 	private Integer roleId;
