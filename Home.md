@@ -56,6 +56,13 @@ public class Role {
 }
 ```
 * private Integer roleId;
+> Role테이블의 필드값인 role_id 입니다.
 * private String description;
+* public Role(Integer roleId, String description)
+* public Integer getRoleId()
+* public void setRoleId(Integer roleId)
+* public String getDescription()
+* setDescription(String description)
+* public String toString()
 
 
